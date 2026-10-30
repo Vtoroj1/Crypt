@@ -152,7 +152,7 @@ namespace Crypt.Utils
                 }
 
                 default:
-                    throw new InvalidOperationException($"Режим {_mode} не поддерживается.");
+                    throw new InvalidOperationException($"Режим {_mode} не поддерживается");
             }
         }
 

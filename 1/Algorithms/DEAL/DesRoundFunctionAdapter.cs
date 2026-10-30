@@ -9,35 +9,28 @@ namespace Crypt.Algorithms.DEAL
         private const int ExpectedInputBytes = 8;
         private const int ExpectedKeyBytes = 8;
 
-        private readonly ISymmetricAlgorithm _des;
-        private byte[] _lastKey;
-
-        public DesRoundFunctionAdapter()
-        {
-            _des = new DesAlgorithm();
-        }
+        [ThreadStatic]
+        private static ISymmetricAlgorithm _des;
+        
+        [ThreadStatic]
+        private static byte[] _lastKey;
 
         public byte[] Transform(byte[] inputBlock, byte[] roundKey)
         {
-            if (inputBlock == null)
-                throw new ArgumentNullException(nameof(inputBlock));
-            if (roundKey == null)
-                throw new ArgumentNullException(nameof(roundKey));
 
-            if (inputBlock.Length != ExpectedInputBytes)
-                throw new ArgumentException(
-                    $"Адаптер DES ожидает блок {ExpectedInputBytes} байт, получено {inputBlock.Length}", nameof(inputBlock));
+            if (inputBlock == null || roundKey == null)
+                throw new ArgumentNullException();
+            if (inputBlock.Length != ExpectedInputBytes || roundKey.Length != ExpectedKeyBytes)
+                throw new ArgumentException("Неверный размер блока или ключа.");
 
-            if (roundKey.Length != ExpectedKeyBytes)
-                throw new ArgumentException(
-                    $"Раундовый ключ DEAL должен быть {ExpectedKeyBytes} байт, получено {roundKey.Length}", nameof(roundKey));
+            if (_des == null)
+                _des = new DesAlgorithm();
 
             if (_lastKey == null || !KeysEqual(_lastKey, roundKey))
             {
                 _des.SetKey(roundKey);
                 _lastKey = (byte[])roundKey.Clone();
             }
-
             return _des.Encrypt(inputBlock);
         }
 
