@@ -1,0 +1,15 @@
+/home/goida/Crypt/4/bin/Debug/net8.0/CryptoLab4
+/home/goida/Crypt/4/bin/Debug/net8.0/CryptoLab4.deps.json
+/home/goida/Crypt/4/bin/Debug/net8.0/CryptoLab4.runtimeconfig.json
+/home/goida/Crypt/4/bin/Debug/net8.0/CryptoLab4.dll
+/home/goida/Crypt/4/bin/Debug/net8.0/CryptoLab4.pdb
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.GeneratedMSBuildEditorConfig.editorconfig
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.AssemblyInfoInputs.cache
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.AssemblyInfo.cs
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.csproj.CoreCompileInputs.cache
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.sourcelink.json
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.dll
+/home/goida/Crypt/4/obj/Debug/net8.0/refint/CryptoLab4.dll
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.pdb
+/home/goida/Crypt/4/obj/Debug/net8.0/CryptoLab4.genruntimeconfig.cache
+/home/goida/Crypt/4/obj/Debug/net8.0/ref/CryptoLab4.dll
