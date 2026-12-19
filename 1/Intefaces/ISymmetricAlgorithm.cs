@@ -8,4 +8,9 @@ namespace Crypt.Interfaces
 
         byte[] Decrypt(byte[] block);
     }
+
+    public interface IBlockSizeProvider
+    {
+        int BlockSizeBytes { get; }
+    }
 }
